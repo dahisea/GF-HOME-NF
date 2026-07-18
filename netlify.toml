@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "https://homegf.dahi.edu.eu.org/:splat"
+  status = 200
+  force = true
